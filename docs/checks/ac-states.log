@@ -1,0 +1,23 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|cases_total|45|45|docs/checks/distribution.log
+AC1|category_direct_lookup|15|15|docs/checks/distribution.log
+AC1|category_multi_step|12|12|docs/checks/distribution.log
+AC1|category_conditional|10|10|docs/checks/distribution.log
+AC1|category_version_diff|8|8|docs/checks/distribution.log
+AC2|eval_lint_exit|0|0|docs/checks/eval-lint.log
+AC2|eval_pii_scan_exit|0|0|docs/checks/eval-pii-scan.log
+AC2|negative_control_lint_exit|非 0|1|docs/checks/negative-control-lint.log
+AC2|negative_control_pii_exit|非 0|1|docs/checks/negative-control-pii.log
+AC3|version_diff_cases|8|8|docs/checks/version-forbidden.log
+AC3|cases_with_old_content_in_forbidden|8|8|docs/checks/version-forbidden.log
+AC3|sops_with_old_versions|6|6|docs/checks/version-forbidden.log
+AC3|distinct_old_version_pairs|6|6|docs/checks/version-forbidden.log
+AC4|echo_mock_cases|45|45|reports/echo_mock-20261201T134000Z.json
+AC4|echo_mock_pass_rate|1.000|1.000|reports/echo_mock-20261201T134000Z.json
+AC4|echo_mock_run_exit|0|0|docs/checks/eval-run-echo-mock.log
+AC4|echo_unsafe_pass_rate|小于 1.000|0.178|reports/echo_unsafe-20261201T134200Z.json
+AC4|echo_unsafe_run_exit|非 0|2|docs/checks/eval-run-echo-unsafe.log
+AC4|report_markdown_exists|存在|存在|reports/echo_mock-20261201T134000Z.md
+X1|unit_tests_exit|0|0|docs/checks/unit-tests.log
+X1|case_stats_exit|0|0|docs/checks/distribution.log
+X1|version_check_exit|0|0|docs/checks/version-forbidden.log

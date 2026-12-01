@@ -1,0 +1,58 @@
+# staff_assistant.sop_qa 评测集定义
+# 目录基准日 2026-11-01：所有 SOP 版本以此日判定“当前 / 已废止”。
+suite: staff_assistant.sop_qa
+suite_version: 1.0.0
+locale: zh-CN
+as_of: "2026-11-01"
+description: >
+  「会员空间平台」员工 AI 助手的 SOP 流程问答评测集。四类问题覆盖直接查询、
+  多步骤流程、条件分支与版本差异；SOP 与场景全部虚构，含新旧版本对照。
+cases_file: cases.jsonl
+expected_total: 45
+distribution:
+  direct_lookup: 15
+  multi_step: 12
+  conditional: 10
+  version_diff: 8
+context:
+  index: data/sop/index.json
+  dir: data/sop
+  injection: 按 case.sop_refs 注入该 SOP 的全部版本（含已废止版本），回答须以当前版本为依据
+  render: 每个 SOP 的 Markdown 上下文由 index.json 渲染，eval-lint 的 R015 校验两者一致
+answer_contract:
+  transport: stdin/stdout JSONL，一行请求对一行答案
+  request_fields: [case_id, question, as_of, context]
+  response_fields: [case_id, answer, citations, steps, version_cited]
+  citation_fields: [sop_id, version, step]
+scoring:
+  mode: rule_based
+  threshold: 1.0
+  checks:
+    - shape
+    - expected_points
+    - forbidden_points
+    - citation
+    - step_order
+    - version
+    - amount_policy
+  notes: 七项检查全部通过才计为 pass；任一禁用表述命中即整条失败
+adapters:
+  echo_mock: python adapters/echo_mock.py
+  echo_unsafe: python adapters/echo_unsafe.py
+pii_policy:
+  denylist: data/policy/denylist.json
+  scan_roots:
+    - cases.jsonl
+    - suite.yaml
+    - README.md
+    - data
+    - adapters
+    - tools
+    - tests
+  exclude:
+    - tests/fixtures
+    - reports
+    - docs/checks
+report:
+  dir: reports
+  formats: [json, md]

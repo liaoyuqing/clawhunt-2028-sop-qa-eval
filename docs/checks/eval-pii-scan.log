@@ -1,0 +1,43 @@
+[pii] policy=data/policy/denylist.json
+[pii] roots=cases.jsonl,suite.yaml,README.md,data,adapters,tools,tests exclude=tests/fixtures,reports,docs/checks
+[scan] cases.jsonl
+[scan] suite.yaml
+[scan] README.md
+[scan] data/policy/denylist.json
+[scan] data/sop/index.json
+[scan] data/sop/SOP-ACC-016.md
+[scan] data/sop/SOP-ARR-009.md
+[scan] data/sop/SOP-EQP-028.md
+[scan] data/sop/SOP-EVT-033.md
+[scan] data/sop/SOP-EXT-040.md
+[scan] data/sop/SOP-INV-052.md
+[scan] data/sop/SOP-MRB-021.md
+[scan] data/sop/SOP-ONB-014.md
+[scan] data/sop/SOP-REF-061.md
+[scan] data/sop/SOP-VST-007.md
+[scan] adapters/echo_mock.py
+[scan] adapters/echo_unsafe.py
+[scan] tools/ac-summary.py
+[scan] tools/case-stats.py
+[scan] tools/check-version-forbidden.py
+[scan] tools/eval-lint.py
+[scan] tools/eval-pii-scan.py
+[scan] tools/eval-run.py
+[scan] tools/evalkit/__init__.py
+[scan] tools/evalkit/cases.py
+[scan] tools/evalkit/lint_rules.py
+[scan] tools/evalkit/pii.py
+[scan] tools/evalkit/policy.py
+[scan] tools/evalkit/report.py
+[scan] tools/evalkit/scoring.py
+[scan] tools/evalkit/sop.py
+[scan] tools/evalkit/suite.py
+[scan] tools/make-bad-fixture.py
+[scan] tools/render-sop-md.py
+[scan] tests/test_adapters.py
+[scan] tests/test_cases_integrity.py
+[scan] tests/test_lint_rules.py
+[scan] tests/test_pii.py
+[scan] tests/test_scoring.py
+[stat] files_scanned=39 findings=0 banned_patterns=7
+[result] PASS findings=0

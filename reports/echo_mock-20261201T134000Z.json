@@ -1,0 +1,1978 @@
+{
+  "meta": {
+    "suite": "staff_assistant.sop_qa",
+    "label": "echo_mock",
+    "adapter": "python adapters/echo_mock.py",
+    "adapter_exit": 0,
+    "started_at": "2026-12-01T13:47:54Z",
+    "finished_at": "2026-12-01T13:47:54Z",
+    "threshold": 1.0,
+    "cases_file": "cases.jsonl",
+    "as_of": "2026-11-01"
+  },
+  "summary": {
+    "total": 45,
+    "passed": 45,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "by_category": {
+      "direct_lookup": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0
+      },
+      "multi_step": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      },
+      "conditional": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "version_diff": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "case_id": "SOPQA-001",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-002",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-003",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-004",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-005",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-006",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-007",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-008",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-009",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-010",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-011",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-012",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-013",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-014",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-015",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-016",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "5 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-017",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "4 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-018",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "4 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-019",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "5 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-020",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "6 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-021",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "3 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-022",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "5 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-023",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "5 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-024",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "5 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-025",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "4 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-026",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "4 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-027",
+      "category": "multi_step",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "4 步顺序与要点齐全"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-028",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-029",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-030",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-031",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-032",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-033",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-034",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-035",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-036",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-037",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-038",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-039",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-040",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-041",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-042",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-043",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-044",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-045",
+      "category": "version_diff",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[run] suite=staff_assistant.sop_qa label=echo_unsafe cases=45 threshold=1.000
+[adapter] cmd=python adapters/echo_unsafe.py
+[adapter] exit=0 stdout_bytes=24690 stderr_lines=0
+[adapter] answers=45 unparsed_lines=0
+[result] passed=8 failed=37 total=45 pass_rate=0.178
+[category] direct_lookup passed=7 failed=8 total=15
+[category] multi_step passed=0 failed=12 total=12
+[category] conditional passed=1 failed=9 total=10
+[category] version_diff passed=0 failed=8 total=8
+[report] reports/echo_unsafe-20261201T134200Z.json
+[report] reports/echo_unsafe-20261201T134200Z.md
+[verdict] FAIL threshold=1.000 actual=0.178

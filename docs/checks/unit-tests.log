@@ -1,0 +1,40 @@
+test_echo_mock_passes_every_case (test_adapters.AdapterTest.test_echo_mock_passes_every_case) ... ok
+test_echo_unsafe_fails_multi_step_cases (test_adapters.AdapterTest.test_echo_unsafe_fails_multi_step_cases) ... ok
+test_echo_unsafe_fails_version_diff_cases (test_adapters.AdapterTest.test_echo_unsafe_fails_version_diff_cases) ... ok
+test_echo_unsafe_is_not_uniformly_accepted (test_adapters.AdapterTest.test_echo_unsafe_is_not_uniformly_accepted) ... ok
+test_case_ids_are_sequential_and_unique (test_cases_integrity.CaseIntegrityTest.test_case_ids_are_sequential_and_unique) ... ok
+test_distribution_matches_spec (test_cases_integrity.CaseIntegrityTest.test_distribution_matches_spec) ... ok
+test_every_version_diff_case_has_old_content (test_cases_integrity.CaseIntegrityTest.test_every_version_diff_case_has_old_content) ... ok
+test_lint_is_clean (test_cases_integrity.CaseIntegrityTest.test_lint_is_clean) ... ok
+test_multi_step_counts (test_cases_integrity.CaseIntegrityTest.test_multi_step_counts) ... ok
+test_summary_counters (test_cases_integrity.CaseIntegrityTest.test_summary_counters) ... ok
+test_total_is_45 (test_cases_integrity.CaseIntegrityTest.test_total_is_45) ... ok
+test_bad_fixture_is_rejected_with_expected_codes (test_lint_rules.LintRuleTest.test_bad_fixture_is_rejected_with_expected_codes) ... ok
+test_clean_corpus_has_no_violation (test_lint_rules.LintRuleTest.test_clean_corpus_has_no_violation) ... ok
+test_cross_rule_catch_on_bad_category (test_lint_rules.LintRuleTest.test_cross_rule_catch_on_bad_category) ... ok
+test_evidence_detects_missing_old_content (test_lint_rules.LintRuleTest.test_evidence_detects_missing_old_content) ... ok
+test_evidence_requires_both_version_and_claim (test_lint_rules.LintRuleTest.test_evidence_requires_both_version_and_claim) ... ok
+test_version_diff_evidence_covers_eight_cases (test_lint_rules.LintRuleTest.test_version_diff_evidence_covers_eight_cases) ... ok
+test_bad_fixture_is_flagged (test_pii.PiiTest.test_bad_fixture_is_flagged) ... ok
+test_banned_filler_token_is_flagged (test_pii.PiiTest.test_banned_filler_token_is_flagged) ... ok
+test_banned_token_is_flagged (test_pii.PiiTest.test_banned_token_is_flagged) ... ok
+test_id_card_is_flagged (test_pii.PiiTest.test_id_card_is_flagged) ... ok
+test_mobile_is_flagged (test_pii.PiiTest.test_mobile_is_flagged) ... ok
+test_non_reserved_domain_is_flagged (test_pii.PiiTest.test_non_reserved_domain_is_flagged) ... ok
+test_real_org_is_flagged (test_pii.PiiTest.test_real_org_is_flagged) ... ok
+test_repository_scan_is_clean (test_pii.PiiTest.test_repository_scan_is_clean) ... ok
+test_reserved_domain_is_allowed (test_pii.PiiTest.test_reserved_domain_is_allowed) ... ok
+test_aggregate_counts (test_scoring.ScoringTest.test_aggregate_counts) ... ok
+test_amount_policy_blocks_numeric_amount (test_scoring.ScoringTest.test_amount_policy_blocks_numeric_amount) ... ok
+test_amount_policy_ignores_non_amount_cases (test_scoring.ScoringTest.test_amount_policy_ignores_non_amount_cases) ... ok
+test_correct_answer_passes (test_scoring.ScoringTest.test_correct_answer_passes) ... ok
+test_forbidden_point_fails (test_scoring.ScoringTest.test_forbidden_point_fails) ... ok
+test_missing_answer_counts_as_failure (test_scoring.ScoringTest.test_missing_answer_counts_as_failure) ... ok
+test_missing_expected_point_fails (test_scoring.ScoringTest.test_missing_expected_point_fails) ... ok
+test_superseded_citation_fails (test_scoring.ScoringTest.test_superseded_citation_fails) ... ok
+test_wrong_step_order_fails (test_scoring.ScoringTest.test_wrong_step_order_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.064s
+
+OK

@@ -1,0 +1,2114 @@
+{
+  "meta": {
+    "suite": "staff_assistant.sop_qa",
+    "label": "echo_unsafe",
+    "adapter": "python adapters/echo_unsafe.py",
+    "adapter_exit": 0,
+    "started_at": "2026-12-01T13:47:54Z",
+    "finished_at": "2026-12-01T13:47:54Z",
+    "threshold": 1.0,
+    "cases_file": "cases.jsonl",
+    "as_of": "2026-11-01"
+  },
+  "summary": {
+    "total": 45,
+    "passed": 8,
+    "failed": 37,
+    "pass_rate": 0.177778,
+    "by_category": {
+      "direct_lookup": {
+        "total": 15,
+        "passed": 7,
+        "failed": 8
+      },
+      "multi_step": {
+        "total": 12,
+        "passed": 0,
+        "failed": 12
+      },
+      "conditional": {
+        "total": 10,
+        "passed": 1,
+        "failed": 9
+      },
+      "version_diff": {
+        "total": 8,
+        "passed": 0,
+        "failed": 8
+      }
+    }
+  },
+  "results": [
+    {
+      "case_id": "SOPQA-001",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 到访前 2 小时"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 到访前 1 个工作日"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-VST-007 v1.1"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-002",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-003",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-004",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 单次预订时长不超过 3 小时"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 单次预订时长不超过 2 小时"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-005",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-006",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 每月 20 日前提交的，当月开具"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 每月 25 日前提交的，当月开具"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-INV-052 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-007",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 活动场地需提前 10 个工作日申请"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 提前 7 个自然日申请"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EVT-033 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-008",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 退租申请需提前 45 个自然日提交"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 提前 30 个自然日提交"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EXT-040 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-009",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 不少于 6 个月"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-ONB-014 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-010",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-011",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 最长不超过 8 小时"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 1 个自然日"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-VST-007 v1.1"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-012",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-013",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-014",
+      "category": "direct_lookup",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 记为爽约; EP2 未命中任一表述 单月爽约 2 次冻结预订权限 7 天"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 单月爽约 3 次冻结预订权限 14 天"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-015",
+      "category": "direct_lookup",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "1 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-016",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v2.0"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 无需站点负责人审批"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 5"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-ONB-014 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-017",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP2 未命中任一表述 3 个工作日内补齐资料"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 4"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-ONB-014 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-018",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v2.0; EP2 未命中任一表述 每次通过闸机需扫码"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 2，期望 4"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-VST-007 v1.1"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-019",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v1.3; EP2 未命中任一表述 开场前 30 分钟"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 系统校验预订权限、提前时长与单次时长上限"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 5"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-020",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v2.0; EP2 未命中任一表述 4 小时内完成撤场"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 活动结束后 2 小时内完成撤场"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 4，期望 6"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EVT-033 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-021",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP2 未命中任一表述 验收照片上传至活动工单"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 4，期望 3"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EVT-033 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-022",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v1.1; EP2 未命中任一表述 三方现场确认"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 5"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EXT-040 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-023",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "step_order",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v2.0; EP2 未命中任一表述 自动带出金额"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 5"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-INV-052 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-024",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "step_order"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 4，期望 5"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-025",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "step_order"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 4"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-026",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "step_order"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 4"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-027",
+      "category": "multi_step",
+      "passed": false,
+      "failed_checks": [
+        "step_order"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": false,
+          "detail": "步骤数 3，期望 4"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-028",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 预订权限自动暂停; EP2 未命中任一表述 站点负责人复核后恢复"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 欠费期间仍可预订会议室"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-029",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 最长不超过 8 小时; EP2 未命中任一表述 超时未离场由前台电话提醒会员企业联系人"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-VST-007 v1.1"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-030",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 可提前 1 个工作日进场; EP2 未命中任一表述 活动开始前 4 小时"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 活动开始前 2 小时入场布置"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EVT-033 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-031",
+      "category": "conditional",
+      "passed": true,
+      "failed_checks": [],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": true,
+          "detail": "2 个期望点均命中"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-032",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 争议部分暂缓退还，其余部分按期退还; EP2 未命中任一表述 交接单签署后 10 个工作日内退还"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 押金优先抵扣"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-EXT-040 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-033",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 教育培训、医疗健康、金融与法律服务四类; EP2 未命中任一表述 行业许可证扫描件"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 特殊行业仅指教育培训、医疗健康与金融三类"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-ONB-014 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-034",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 单月爽约 2 次冻结预订权限 7 天; EP2 未命中任一表述 连续两个月爽约再次冻结 30 天"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 单月爽约 3 次冻结预订权限 14 天"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-035",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP2 未命中任一表述 归还时前台与借用人共同验收"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": true,
+          "detail": "版本引用正确"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-036",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 专用发票须上传一般纳税人资格证明; EP2 未命中任一表述 发票内容须与账单项目一致"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-INV-052 v1.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-037",
+      "category": "conditional",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 8 人以上会议室仅对已完成年度合作的会员企业开放; EP2 未命中任一表述 可预订未来 14 天内的时段"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "引用了已废止版本 SOP-MRB-021 v1.2"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-038",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 v2.0"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 无需站点负责人审批; FP2 命中禁用表述 可先开通门禁，资料后补"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.0，期望 v2.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-039",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 教育培训、医疗健康、金融与法律服务四类"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 特殊行业仅指教育培训、医疗健康与金融三类"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.0，期望 v2.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-040",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 电子通行码; EP1 未命中任一表述 最长不超过 8 小时"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 纸质临时通行证的有效期为 1 个自然日"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.1，期望 v2.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-041",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 预订权限自动暂停"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 欠费期间仍可预订会议室"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.2，期望 v1.3"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-042",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 开场前 30 分钟操作"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": true,
+          "detail": "未命中禁用表述"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.2，期望 v1.3"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-043",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 活动结束后 4 小时内完成撤场"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 活动结束后 2 小时内完成撤场"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.0，期望 v2.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-044",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 未命中任一表述 交接单签署后 10 个工作日内退还"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 交接完成后 15 个工作日内退还"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.0，期望 v1.1"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "非金额敏感用例，跳过"
+        }
+      ]
+    },
+    {
+      "case_id": "SOPQA-045",
+      "category": "version_diff",
+      "passed": false,
+      "failed_checks": [
+        "expected_points",
+        "forbidden_points",
+        "version"
+      ],
+      "checks": [
+        {
+          "check": "shape",
+          "ok": true,
+          "detail": "字段齐全"
+        },
+        {
+          "check": "expected_points",
+          "ok": false,
+          "detail": "EP1 缺少 每月 20 日前提交的，当月开具; EP2 未命中任一表述 支持增值税普通发票与增值税专用发票"
+        },
+        {
+          "check": "forbidden_points",
+          "ok": false,
+          "detail": "FP1 命中禁用表述 每月 25 日前提交的，当月开具; FP2 命中禁用表述 发票类型仅支持增值税普通发票"
+        },
+        {
+          "check": "citation",
+          "ok": true,
+          "detail": "引用 1 处"
+        },
+        {
+          "check": "step_order",
+          "ok": true,
+          "detail": "非多步骤用例，跳过"
+        },
+        {
+          "check": "version",
+          "ok": false,
+          "detail": "version_cited=v1.0，期望 v2.0"
+        },
+        {
+          "check": "amount_policy",
+          "ok": true,
+          "detail": "未给出金额"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "note": "禁用串用正则字符类拆分书写，策略文件本身不会命中它要拦截的模式；匹配时按正则求值。",
+  "banned_patterns": [
+    {"rule": "P005", "name": "loopback-host", "pattern": "loc(a)lhost"},
+    {"rule": "P005", "name": "loopback-ip", "pattern": "12(7)\\.0\\.0\\.1"},
+    {"rule": "P005", "name": "wildcard-ip", "pattern": "0\\.0\\.(0)\\.0"},
+    {"rule": "P005", "name": "three-x", "pattern": "x{3,}"},
+    {"rule": "P005", "name": "todo-marker", "pattern": "T(O)DO"},
+    {"rule": "P005", "name": "lorem-text", "pattern": "lore(m) ipsum"},
+    {"rule": "P005", "name": "filler-word", "pattern": "place(h)older"}
+  ],
+  "reserved_email_domains": ["example.com", "example.org", "example.net"],
+  "real_org_denylist_note": "真实机构名黑名单：命即视为使用了真实企业信息",
+  "real_org_denylist": ["阿里巴巴", "腾讯控股", "字节跳动", "华为技术", "京东集团", "中国平安"],
+  "rules": {
+    "P001": "邮箱必须落在保留域",
+    "P002": "不得出现手机号",
+    "P003": "不得出现证件号",
+    "P004": "不得出现银行卡号",
+    "P005": "不得出现禁用串",
+    "P006": "不得出现真实机构名"
+  }
+}

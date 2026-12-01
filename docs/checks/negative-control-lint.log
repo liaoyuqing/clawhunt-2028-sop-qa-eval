@@ -1,0 +1,18 @@
+[lint] suite=staff_assistant.sop_qa cases=44 sops=10
+[stat] category=direct_lookup label=直接查询 actual=15 expected=15 match=yes
+[stat] category=multi_step label=多步骤流程 actual=12 expected=12 match=yes
+[stat] category=conditional label=条件分支 actual=11 expected=10 match=no
+[stat] category=version_diff label=版本差异 actual=6 expected=8 match=no
+[stat] total_actual=44 total_expected=45
+[stat] version_diff=6 multi_step=12 conditional=11 direct_lookup=15
+VIOLATION|R002|-|用例总数 44，期望 45
+VIOLATION|R003|-|conditional 实际 11 条，期望 10 条
+VIOLATION|R003|-|version_diff 实际 6 条，期望 8 条
+VIOLATION|R014|SOPQA-006|开票与退款链路必须标注 no_amount=true
+VIOLATION|R004|SOPQA-007|case_id 重复
+VIOLATION|R004|SOPQA-007|case_id 序号与行序不一致（第 8 条）
+VIOLATION|R010|SOPQA-020|步骤数 5 与流程定义 6 不一致
+VIOLATION|R011|SOPQA-041|条件分支用例缺少 decision 字段
+VIOLATION|R012|SOPQA-042|forbidden_points 未写入旧版本内容（需同时包含旧版本号与旧版要点原文）
+[stat] rules_checked=16 violations=9 rule_codes=R002,R003,R004,R010,R011,R012,R014
+[result] FAIL violations=9

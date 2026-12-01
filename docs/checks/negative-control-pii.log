@@ -1,0 +1,7 @@
+[pii] policy=data/policy/denylist.json
+[pii] roots=tests/fixtures/bad_cases.jsonl exclude=nothing
+[scan] tests/fixtures/bad_cases.jsonl
+FINDING|P002|mobile-number|tests/fixtures/bad_cases.jsonl|3|138******34
+FINDING|P001|email-domain|tests/fixtures/bad_cases.jsonl|10|fin*********om
+[stat] files_scanned=1 findings=2 banned_patterns=7
+[result] FAIL findings=2

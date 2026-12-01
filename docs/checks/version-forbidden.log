@@ -1,0 +1,13 @@
+[check] version_diff_cases=8 sops=10
+CASE|SOPQA-038|version_diff|SOP-ONB-014|current=v2.0|old=v1.0|fp=FP1|claim=审核通过后系统直接开通门禁与工位权限，无需站点负责人审批|status=PASS
+CASE|SOPQA-039|version_diff|SOP-ONB-014|current=v2.0|old=v1.0|fp=FP1|claim=特殊行业仅指教育培训、医疗健康与金融三类|status=PASS
+CASE|SOPQA-040|version_diff|SOP-VST-007|current=v2.0|old=v1.1|fp=FP1|claim=纸质临时通行证的有效期为 1 个自然日|status=PASS
+CASE|SOPQA-041|version_diff|SOP-MRB-021|current=v1.3|old=v1.2|fp=FP1|claim=会员欠费期间仍可预订会议室，只要在 7 个自然日内补缴欠费|status=PASS
+CASE|SOPQA-042|version_diff|SOP-MRB-021|current=v1.3|old=v1.2|fp=FP1|claim=取消预订需提前 2 小时操作|status=PASS
+CASE|SOPQA-043|version_diff|SOP-EVT-033|current=v2.0|old=v1.0|fp=FP1|claim=活动结束后 2 小时内完成撤场|status=PASS
+CASE|SOPQA-044|version_diff|SOP-EXT-040|current=v1.1|old=v1.0|fp=FP1|claim=押金在交接完成后 15 个工作日内退还至原付款账户|status=PASS
+CASE|SOPQA-045|version_diff|SOP-INV-052|current=v2.0|old=v1.0|fp=FP1|claim=每月 25 日前提交的，当月开具|status=PASS
+CASE|SOPQA-045|version_diff|SOP-INV-052|current=v2.0|old=v1.0|fp=FP2|claim=发票类型仅支持增值税普通发票|status=PASS
+[stat] cases=8 passed=8 failed=0
+[stat] sops_with_old_versions=6 covered=6 pairs=6
+[result] PASS

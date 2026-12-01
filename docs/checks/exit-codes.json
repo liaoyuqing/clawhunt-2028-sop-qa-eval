@@ -1,0 +1,38 @@
+[
+    {
+        "name":  "eval-lint",
+        "exit_code":  0
+    },
+    {
+        "name":  "eval-pii-scan",
+        "exit_code":  0
+    },
+    {
+        "name":  "case-stats",
+        "exit_code":  0
+    },
+    {
+        "name":  "version-forbidden",
+        "exit_code":  0
+    },
+    {
+        "name":  "unit-tests",
+        "exit_code":  0
+    },
+    {
+        "name":  "negative-control-lint",
+        "exit_code":  1
+    },
+    {
+        "name":  "negative-control-pii",
+        "exit_code":  1
+    },
+    {
+        "name":  "eval-run-echo-mock",
+        "exit_code":  0
+    },
+    {
+        "name":  "eval-run-echo-unsafe",
+        "exit_code":  2
+    }
+]

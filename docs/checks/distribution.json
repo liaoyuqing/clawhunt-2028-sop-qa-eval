@@ -1,0 +1,39 @@
+{
+  "total": 45,
+  "by_category": {
+    "direct_lookup": 15,
+    "multi_step": 12,
+    "conditional": 10,
+    "version_diff": 8
+  },
+  "by_sop": {
+    "SOP-ACC-016": 3,
+    "SOP-ARR-009": 3,
+    "SOP-EQP-028": 4,
+    "SOP-EVT-033": 5,
+    "SOP-EXT-040": 4,
+    "SOP-INV-052": 4,
+    "SOP-MRB-021": 8,
+    "SOP-ONB-014": 6,
+    "SOP-REF-061": 3,
+    "SOP-VST-007": 5
+  },
+  "version_diff_cases": 8,
+  "version_diff_sops": [
+    "SOP-EVT-033",
+    "SOP-EXT-040",
+    "SOP-INV-052",
+    "SOP-MRB-021",
+    "SOP-ONB-014",
+    "SOP-VST-007"
+  ],
+  "multi_step_cases": 12,
+  "multi_step_steps": 54,
+  "conditional_cases": 10,
+  "conditional_with_decision": 10,
+  "no_amount_cases": 7,
+  "expected_points": 71,
+  "forbidden_points": 47,
+  "sop_count": 10,
+  "as_of": "2026-11-01"
+}

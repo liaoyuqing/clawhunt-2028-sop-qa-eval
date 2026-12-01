@@ -1,0 +1,14 @@
+[stat] total=45
+[stat] category=direct_lookup actual=15 expected=15 match=yes
+[stat] category=multi_step actual=12 expected=12 match=yes
+[stat] category=conditional actual=10 expected=10 match=yes
+[stat] category=version_diff actual=8 expected=8 match=yes
+[stat] sop_count=10
+[stat] multi_step_steps=54
+[stat] conditional_with_decision=10
+[stat] no_amount_cases=7
+[stat] expected_points=71
+[stat] forbidden_points=47
+[out] docs/checks/distribution.md
+[out] docs/checks/distribution.json
+[result] PASS
